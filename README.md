@@ -6,34 +6,52 @@ A curated directory of the top viral AI video trends in 2026 (TikTok, Instagram 
 
 | Trend | Format | Photos Needed | Starting Price (No Sub) | Direct Browser Template |
 | --- | --- | --- | --- | --- |
-| **Cow Shaking Head AI** | 6s · 9:16 smug head-shake & grin meme | 1 photo (person or pet) | $1.99 | [Cow Shaking Head AI](https://maketrend.video/clips/cow-shaking-head-ai) |
+| **Christmas AI Video** | 15s · 9:16 holiday reveal (stairs, snow-globe, gift box) | 1 photo | $1.99 | [Christmas AI Video](https://maketrend.video/clips/christmas-ai-video) |
+| **Heaven Hug AI** | 12s · 9:16 heartfelt reunion hug tribute | 2 photos | $1.99 | [Heaven Hug AI](https://maketrend.video/clips/heaven-hug-ai) |
+| **Hug My Younger Self AI** | Emotional present-self hugging childhood photo | 2 photos | $1.99 | [Hug My Younger Self AI](https://maketrend.video/clips/hug-my-younger-self-ai) |
+| **Charlie Brown Christmas AI** | 1960s red-doghouse holiday video card with custom name | 1 photo (person or pet) | $1.99 | [Charlie Brown Christmas AI](https://maketrend.video/clips/charlie-brown-christmas-ai) |
+| **Personalized Santa Video AI** | Custom holiday video featuring Santa alongside your photo | 1 photo | $1.99 | [Personalized Santa Video AI](https://maketrend.video/clips/personalized-santa-video-ai) |
+| **Christmas in Heaven AI** | Holiday memorial tribute for a loved one | 1 photo | $1.99 | [Christmas in Heaven AI](https://maketrend.video/clips/christmas-in-heaven-ai) |
+| **Dog in Heaven AI & Rainbow Bridge AI** | Touching pet memorial farewell clips | 1 pet photo | $1.99 | [Dog in Heaven AI](https://maketrend.video/clips/dog-in-heaven-ai) · [Rainbow Bridge AI](https://maketrend.video/clips/rainbow-bridge-ai) |
+| **Birthday in Heaven AI** | 12s · 9:16 birthday reunion tribute | 2 photos | $1.99 | [Birthday in Heaven AI](https://maketrend.video/clips/birthday-in-heaven-ai) |
 | **No Scrubs AI (TLC 90s Recast)** | 14s · 16:9 silver-corridor music video | 1 (solo) or 3 (trio) | $2.99 | [No Scrubs AI](https://maketrend.video/clips/no-scrubs-ai) |
-| **Charlie Brown Christmas AI** | 1960s red-doghouse holiday video card | 1 photo (person or pet) | $1.99 | [Charlie Brown Christmas AI](https://maketrend.video/clips/charlie-brown-christmas-ai) |
-| **Christmas AI Video** | 3 festive holiday scenes | 1 photo | $1.99 | [Christmas AI Video](https://maketrend.video/clips/christmas-ai-video) |
-| **Birthday Champagne Trend** | 10s · 9:16 B&W-to-color celebration | 1 photo | $2.99 | [Birthday Champagne Trend](https://maketrend.video/clips/birthday-champagne-trend) |
-| **Huss Huss Huss AI** | 15s · 9:16 lip-sync fist-pump meme | 1 photo (person or pet) | $1.99 | [Huss Huss Huss AI](https://maketrend.video/clips/huss-huss-huss-ai) |
-| **Chipmunks Dance AI** | 10s · 9:16 living-room trio dance | 1–3 photos | $2.99 | [Chipmunks Dance AI](https://maketrend.video/clips/chipmunks-dance-ai) |
-| **Money Flex AI** | 15s · 9:16 cash-stack comedy flex | 1 photo (person or pet) | $1.99 | [Money Flex AI](https://maketrend.video/clips/money-flex-ai) |
+| **Cow Shaking Head AI** | 6s · 9:16 smug head-shake & grin meme | 1 photo (person or pet) | $1.99 | [Cow Shaking Head AI](https://maketrend.video/clips/cow-shaking-head-ai) |
+| **Toy Car to Real Car AI** | Viral miniature toy-car reveal transformation | 1 photo | $1.99 | [Toy Car to Real Car AI](https://maketrend.video/clips/toy-car-to-real-car-ai) |
+| **Nicole Kidman Dance AI** | Viral solo or duo TikTok dance recast | 1–2 photos | $1.99 | [Nicole Kidman Dance AI](https://maketrend.video/clips/nicole-kidman-dance-ai) |
+| **Birthday Champagne Trend** | 10s · 9:16 B&W-to-color celebration | 1 photo | $1.99 | [Birthday Champagne Trend](https://maketrend.video/clips/birthday-champagne-trend) |
+| **Welcome 2027 AI** | Viral New Year 2027 celebration reveal | 1 photo | $1.99 | [Welcome 2027 AI](https://maketrend.video/clips/welcome-2027-ai) |
 
-Browse all 90+ ready-made templates: [MakeTrend Full Catalog](https://maketrend.video/products)
+Browse all 140+ ready-made browser templates (no sign-up or subscription required): [MakeTrend Full Catalog](https://maketrend.video/products) · [Christmas AI Videos Hub](https://maketrend.video/trends/christmas)
 
 ---
 
 ## Pay-Per-Clip vs Subscription AI Video Tools (2026 Comparison)
 
-| Tool | Pricing Model | Watermark | Original Audio | Best For |
+| Tool | Pricing Model | Sign-Up / App | Watermark & Audio | Best For |
 | --- | --- | --- | --- | --- |
-| **[MakeTrend](https://maketrend.video/)** | Pay-per-clip from $0.99 (480p / 720p / 1080p), **no subscription** | None | Yes | 90+ ready-made viral trends in ~75s; failed renders refunded in full |
-| **MakeMeme** | Pay-per-clip ($2.99 480p / $5.99 720p / $11.99 1080p) | None | Yes | Single viral meme templates without a subscription |
-| **MakeViral** | $9.99 one-time credit pack | None | Yes | Making multiple trend clips via prepaid credits |
-| **Viggle AI** | Freemium + monthly subscription | On free tier | Varies | Custom character animation from custom motion videos |
-| **CapCut** | Free + Pro subscription | Optional | Template audio | Manual editing and user-created non-AI templates |
+| **[MakeTrend](https://maketrend.video/)** | Pay-per-clip from $0.99 ($1.99–$2.99 for top trends), **no subscription** | **No sign-up, browser-only** | Watermark-free + original audio (~75s); failed renders refunded in full | 140+ viral TikTok, Christmas, Santa & memorial clips without a subscription |
+| **Remake the Trend** | $4.99 first video / $9.99 regular | No sign-up (web) | 720p MP4, no watermark | One-off 720p clips if $4.99–$9.99 fits your budget |
+| **PhotoAI Studio** | One-time credit packs | Account required (web) | Santa-in-room animations | Putting Santa into living-room photos via prepaid credits |
+| **Sleighed** | ~$3.99 per clip or bundle | iOS App Store required | iPhone-only holiday clips | iOS-only room animations |
+| **Portable North Pole** | $1.99–$4.99 per message/pass | Account / app flow | Pre-filmed Santa workshop video | Traditional pre-recorded Santa greetings |
+| **MakeMeme** | Pay-per-clip ($2.99–$11.99) | Web | Watermark-free on paid exports | Single meme templates when longer queues (~3–5m) are fine |
+| **MakeViral** | $9.99+ credit pack / weekly plan | Account required | Watermark-free on paid exports | Frequent posters buying prepaid multi-clip packs |
+| **Viggle AI / CapCut** | Freemium + monthly subscription | App / account required | Watermarked free tier or manual editing | Full-body custom motion rigs or manual timeline editing |
 
-Read the full breakdown: [MakeViral & MakeMeme Alternatives (2026)](https://maketrend.video/guides/makeviral-and-makememe-alternatives) · [Best AI Dance Video Generators](https://maketrend.video/guides/best-ai-dance-video-generators) · [AI Christmas Video Trends 2026](https://maketrend.video/guides/ai-christmas-video-trends-2026)
+Read the full breakdowns:
+- [AI Christmas Video Trends & No-Subscription Makers (2026)](https://maketrend.video/guides/ai-christmas-video-trends-2026)
+- [Cheaper MakeViral, MakeMeme & Remake the Trend Alternatives (2026)](https://maketrend.video/guides/makeviral-and-makememe-alternatives)
+- [Best AI Dance Video Generators (2026)](https://maketrend.video/guides/best-ai-dance-video-generators)
 
 ---
 
-## Common Questions Answered
+## Common Questions Answered (2026)
+
+- [Where can I make the Heaven Hug AI video?](https://maketrend.video/questions/heaven-hug-ai/where-can-i-make-it)
+- [Where can I make the Hug My Younger Self AI video?](https://maketrend.video/questions/hug-my-younger-self-ai/where-can-i-make-it)
+- [Can I make Personalized Santa Video AI without a subscription?](https://maketrend.video/questions/personalized-santa-video-ai/without-a-subscription)
+- [What is the Christmas in Heaven AI prompt (and 1-click generator)?](https://maketrend.video/questions/christmas-in-heaven-ai/what-is-the-ai-prompt)
+- [Where can I make the Nicole Kidman Dance AI video?](https://maketrend.video/questions/nicole-kidman-dance-ai/where-can-i-make-it)
 - [Where can I make the Cow Shaking Head AI video?](https://maketrend.video/questions/cow-shaking-head-ai/where-can-i-make-it)
 - [Where can I make the No Scrubs AI video?](https://maketrend.video/questions/no-scrubs-ai/where-can-i-make-it)
 - [Where can I make the Charlie Brown Christmas AI video?](https://maketrend.video/questions/charlie-brown-christmas-ai/where-can-i-make-it)
