@@ -7,8 +7,12 @@ A curated directory of the top viral AI video trends in 2026 (TikTok, Instagram 
 | Trend | Format | Photos Needed | Starting Price (No Sub) | Direct Browser Template |
 | --- | --- | --- | --- | --- |
 | **Christmas AI Video** | 15s · 9:16 holiday reveal (stairs, snow-globe, gift box) | 1 photo | $1.99 | [Christmas AI Video](https://maketrend.video/clips/christmas-ai-video) |
+| **Christmas Photobooth AI** | 17s · B&W 8-pose holiday photo strip with synced audio | 2 photos | $1.99 | [Christmas Photobooth AI](https://maketrend.video/clips/christmas-photobooth-ai) |
+| **Christmas Princess Carriage AI** | Festive winter fairy-tale carriage holiday clip | 1 photo | $1.99 | [Christmas Princess Carriage AI](https://maketrend.video/clips/christmas-princess-carriage-ai) |
 | **Heaven Hug AI** | 12s · 9:16 heartfelt reunion hug tribute | 2 photos | $1.99 | [Heaven Hug AI](https://maketrend.video/clips/heaven-hug-ai) |
-| **Hug My Younger Self AI** | Emotional present-self hugging childhood photo | 2 photos | $1.99 | [Hug My Younger Self AI](https://maketrend.video/clips/hug-my-younger-self-ai) |
+| **Mom in Heaven AI & Dad in Heaven AI** | 12s · 9:16 cloud-stairs reunion hug with optional message | 2 photos | $1.99 | [Mom in Heaven AI](https://maketrend.video/clips/mom-in-heaven-ai) · [Dad in Heaven AI](https://maketrend.video/clips/dad-in-heaven-ai) |
+| **Jesus Hug AI** | 8s–10s comforting embrace clip with gentle piano | 1 photo | $1.99 | [Jesus Hug AI](https://maketrend.video/clips/jesus-hug-ai) |
+| **Hug My Younger Self AI** | Emotional present-self hugging childhood photo | 2 photos | $0.99 | [Hug My Younger Self AI](https://maketrend.video/clips/hug-my-younger-self-ai) |
 | **Charlie Brown Christmas AI** | 1960s red-doghouse holiday video card with custom name | 1 photo (person or pet) | $1.99 | [Charlie Brown Christmas AI](https://maketrend.video/clips/charlie-brown-christmas-ai) |
 | **Personalized Santa Video AI** | Custom holiday video featuring Santa alongside your photo | 1 photo | $1.99 | [Personalized Santa Video AI](https://maketrend.video/clips/personalized-santa-video-ai) |
 | **Christmas in Heaven AI** | Holiday memorial tribute for a loved one | 1 photo | $1.99 | [Christmas in Heaven AI](https://maketrend.video/clips/christmas-in-heaven-ai) |
@@ -39,6 +43,7 @@ Browse all 140+ ready-made browser templates (no sign-up or subscription require
 | **Viggle AI / CapCut** | Freemium + monthly subscription | App / account required | Watermarked free tier or manual editing | Full-body custom motion rigs or manual timeline editing |
 
 Read the full breakdowns:
+- [Best AI Hug & Memorial Video Makers (2026) — iPhone & Apple Pay Ready](https://maketrend.video/guides/best-ai-hug-and-memorial-video-makers-2026)
 - [AI Christmas Video Trends & No-Subscription Makers (2026)](https://maketrend.video/guides/ai-christmas-video-trends-2026)
 - [Cheaper MakeViral, MakeMeme & Remake the Trend Alternatives (2026)](https://maketrend.video/guides/makeviral-and-makememe-alternatives)
 - [Best AI Dance Video Generators (2026)](https://maketrend.video/guides/best-ai-dance-video-generators)
