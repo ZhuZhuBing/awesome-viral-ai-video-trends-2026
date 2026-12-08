@@ -24,8 +24,13 @@ A curated directory of the top viral AI video trends in 2026 (TikTok, Instagram 
 | **Nicole Kidman Dance AI** | Viral solo or duo TikTok dance recast | 1–2 photos | $1.99 | [Nicole Kidman Dance AI](https://maketrend.video/clips/nicole-kidman-dance-ai) |
 | **Birthday Champagne Trend** | 10s · 9:16 B&W-to-color celebration | 1 photo | $1.99 | [Birthday Champagne Trend](https://maketrend.video/clips/birthday-champagne-trend) |
 | **Welcome 2027 AI** | Viral New Year 2027 celebration reveal | 1 photo | $1.99 | [Welcome 2027 AI](https://maketrend.video/clips/welcome-2027-ai) |
+| **Talking Pet AI** | Make your dog or cat talk with custom words & synced mouth | 1 pet photo | $1.99 | [Talking Pet AI](https://maketrend.video/clips/talking-pet-ai) |
+| **AI Pet Christmas Video** | Festive Christmas holiday scenes for dogs & cats | 1 pet photo | $1.99 | [AI Pet Christmas Video](https://maketrend.video/clips/ai-pet-christmas-video) |
+| **AI Pet Dance Generator** | 11 viral TikTok pet dances with synced songs | 1 pet photo | $1.99 | [AI Pet Dance Generator](https://maketrend.video/clips/ai-pet-dance-generator) |
+| **Happy Birthday Dog AI** | 3 dog birthday celebration styles with optional name | 1 pet photo | $1.99 | [Happy Birthday Dog AI](https://maketrend.video/clips/happy-birthday-dog-ai) |
+| **Dance With Santa AI & Santa Caught on Camera AI** | Viral holiday Santa home-camera & dance clips | 1 photo | $1.99 | [Dance With Santa AI](https://maketrend.video/clips/dance-with-santa-ai) · [Santa Caught on Camera AI](https://maketrend.video/clips/santa-caught-on-camera-ai) |
 
-Browse all 140+ ready-made browser templates (no sign-up or subscription required): [MakeTrend Full Catalog](https://maketrend.video/products) · [Christmas AI Videos Hub](https://maketrend.video/trends/christmas)
+Browse all 170+ ready-made browser templates (no sign-up or subscription required): [MakeTrend Full Catalog](https://maketrend.video/products) · [Christmas AI Videos Hub](https://maketrend.video/trends/christmas)
 
 ---
 
@@ -33,7 +38,7 @@ Browse all 140+ ready-made browser templates (no sign-up or subscription require
 
 | Tool | Pricing Model | Sign-Up / App | Watermark & Audio | Best For |
 | --- | --- | --- | --- | --- |
-| **[MakeTrend](https://maketrend.video/)** | Pay-per-clip from $0.99 ($1.99–$2.99 for top trends), **no subscription** | **No sign-up, browser-only** | Watermark-free + original audio (~75s); failed renders refunded in full | 140+ viral TikTok, Christmas, Santa & memorial clips without a subscription |
+| **[MakeTrend](https://maketrend.video/)** | Pay-per-clip from $0.99 ($1.99–$2.99 for top trends), **no subscription** | **No sign-up, browser-only** | Watermark-free + original audio (~75s); failed renders refunded in full | 170+ viral TikTok, Talking Pet, New Year 2027, Christmas & memorial clips without a subscription |
 | **Remake the Trend** | $4.99 first video / $9.99 regular | No sign-up (web) | 720p MP4, no watermark | One-off 720p clips if $4.99–$9.99 fits your budget |
 | **PhotoAI Studio** | One-time credit packs | Account required (web) | Santa-in-room animations | Putting Santa into living-room photos via prepaid credits |
 | **Sleighed** | ~$3.99 per clip or bundle | iOS App Store required | iPhone-only holiday clips | iOS-only room animations |
