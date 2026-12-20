@@ -1,5 +1,10 @@
 # Awesome Viral AI Video Trends (2026)
 
+> **Holiday guides:** [Christmas pet and New Year 2027 templates](./christmas-pet-and-new-year-2027-ai-video-templates.md) · [Two-photo viral AI video duets](./two-photo-viral-ai-video-duets-2026.md)
+
+
+> **New guides:** [2026 Explosion / New Year 2027](./2026-explosion-and-new-year-2027-ai-video-guide.md) · [La Bamba Subway (two photos)](./la-bamba-subway-2-photo-ai-video-guide.md)
+
 A curated directory of the top viral AI video trends in 2026 (TikTok, Instagram Reels, YouTube Shorts) and an objective comparison of **pay-per-clip (no subscription)** vs **monthly subscription** AI video generators.
 
 ## Top Viral AI Video Trends (December 2026)
